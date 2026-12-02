@@ -2242,7 +2242,7 @@ export const courses: Course[] = [
     shortTitle: "Cybersecurity Basics",
     description: "Build a practical foundation in cybersecurity, from core security principles and safe account habits to phishing analysis, digital forensics, SIEM investigations, and incident response.",
     difficulty: "easy",
-    duration: "15 hours",
+    duration: "21 hours",
     price: 499,
     bgImage: "courses/cybersecurity-frameworks-bg.jpg",
     modules: [
@@ -2254,6 +2254,8 @@ export const courses: Course[] = [
           { id: "cyber-1.1", title: "What Cybersecurity Protects", description: "Learn what security protects and how confidentiality, integrity, and availability guide decisions.", duration: "25 min", status: "unlocked" },
           { id: "cyber-1.2", title: "Threats, Vulnerabilities, and Risk", description: "Distinguish threats from weaknesses and prioritize risk using likelihood and impact.", duration: "25 min", status: "unlocked" },
           { id: "cyber-1.3", title: "Security Controls and Defense in Depth", description: "Connect common safeguards to risks and practice building layered protection.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-1.4", title: "Security Policies and Shared Responsibility", description: "Understand how policies, standards, and procedures turn security expectations into repeatable work.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-1.5", title: "Privacy, Ethics, and Responsible Security", description: "Apply authorization, privacy, and responsible disclosure principles to everyday security work.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2264,6 +2266,8 @@ export const courses: Course[] = [
           { id: "cyber-2.1", title: "Social Engineering and Phishing", description: "Recognize common manipulation tactics and verify unusual requests safely.", duration: "25 min", status: "unlocked" },
           { id: "cyber-2.2", title: "Malware and Common Attack Paths", description: "Understand common ways incidents begin and how to report suspicious device activity.", duration: "25 min", status: "unlocked" },
           { id: "cyber-2.3", title: "Building Safe Security Habits", description: "Practice safe communication, verification, and prompt incident reporting.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-2.4", title: "Credential Theft and Account Takeover", description: "Recognize password reuse, stolen sessions, and unexpected sign-in activity as account-risk signals.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-2.5", title: "Ransomware and Digital Extortion", description: "Understand common ransomware impacts and the safe reporting steps that support response teams.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2274,6 +2278,8 @@ export const courses: Course[] = [
           { id: "cyber-3.1", title: "Identity, Authentication, and Authorization", description: "Understand identities, proof of identity, and permission decisions.", duration: "25 min", status: "unlocked" },
           { id: "cyber-3.2", title: "Passwords, MFA, and Account Protection", description: "Use unique passwords, MFA, and secure account recovery practices.", duration: "25 min", status: "unlocked" },
           { id: "cyber-3.3", title: "Least Privilege and Access Reviews", description: "Apply least privilege and review access through role changes and offboarding.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-3.4", title: "Privileged and Service Accounts", description: "Limit administrative access and give non-human accounts clear owners and narrow permissions.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-3.5", title: "Account Lifecycle Management", description: "Track access from onboarding through role changes and timely offboarding.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2284,6 +2290,8 @@ export const courses: Course[] = [
           { id: "cyber-4.1", title: "Updates and Secure Configuration", description: "Prioritize updates and use supported, securely configured devices.", duration: "25 min", status: "unlocked" },
           { id: "cyber-4.2", title: "Endpoint Protection and Safe Device Use", description: "Protect endpoints and respond to alerts without destroying useful evidence.", duration: "25 min", status: "unlocked" },
           { id: "cyber-4.3", title: "Network Basics and Segmentation", description: "Learn how network boundaries and protected remote access reduce exposure.", duration: "30 min", status: "unlocked" },
+          { id: "cyber-4.4", title: "Firewalls, Ports, and Secure Connections", description: "Learn how network rules limit traffic and why encrypted connections still need trusted destinations.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-4.5", title: "Wi-Fi and Remote Work Safety", description: "Choose safer wireless and remote-access practices for work devices and information.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2294,6 +2302,8 @@ export const courses: Course[] = [
           { id: "cyber-5.1", title: "Data Classification and Safe Handling", description: "Apply classification rules while storing, sharing, and disposing of information.", duration: "25 min", status: "unlocked" },
           { id: "cyber-5.2", title: "Web, Email, and Secure Communication", description: "Verify destinations and share sensitive information through approved channels.", duration: "25 min", status: "unlocked" },
           { id: "cyber-5.3", title: "Cloud Security and Backups", description: "Understand shared cloud responsibilities and validate recovery with restore tests.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-5.4", title: "Privacy, Data Minimization, and Retention", description: "Reduce unnecessary collection and keep information only as long as approved and needed.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-5.5", title: "Secure File Sharing and Data Loss Prevention", description: "Share files with the right people and recognize controls that help prevent accidental exposure.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2304,6 +2314,8 @@ export const courses: Course[] = [
           { id: "cyber-6.1", title: "Logging and Monitoring Basics", description: "Learn how useful logs and alert review support security investigations.", duration: "25 min", status: "unlocked" },
           { id: "cyber-6.2", title: "Incident Response: First Steps", description: "Follow a coordinated response flow and preserve relevant evidence.", duration: "25 min", status: "unlocked" },
           { id: "cyber-6.3", title: "Recovery, Continuity, and Lessons Learned", description: "Practice incident recovery, continuity planning, and follow-up improvements.", duration: "40 min", status: "unlocked" },
+          { id: "cyber-6.4", title: "Vulnerability Reporting and Prioritization", description: "Report security weaknesses responsibly and understand how teams prioritize remediation.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-6.5", title: "Incident Escalation and Communication", description: "Prepare a clear handoff with verified facts, impact, actions, and open questions.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2314,6 +2326,8 @@ export const courses: Course[] = [
           { id: "cyber-7.1", title: "Email Headers and Sender Verification", description: "Read sender, reply, and authentication clues without treating one signal as proof.", duration: "25 min", status: "unlocked" },
           { id: "cyber-7.2", title: "Safe URL and Attachment Triage", description: "Record suspicious link and file details safely using approved tools.", duration: "30 min", status: "unlocked" },
           { id: "cyber-7.3", title: "Phishing Campaign Scoping and Response", description: "Scope a reported email campaign and coordinate evidence-based next steps.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-7.4", title: "SPF, DKIM, and DMARC in Practice", description: "Interpret email authentication results as useful signals, not stand-alone proof of safety or fraud.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-7.5", title: "Business Email Compromise and Payment Fraud", description: "Spot high-impact payment and account-change requests and verify them through trusted channels.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2324,6 +2338,8 @@ export const courses: Course[] = [
           { id: "cyber-8.1", title: "Evidence Integrity and Chain of Custody", description: "Preserve originals and document how digital evidence is collected and handled.", duration: "25 min", status: "unlocked" },
           { id: "cyber-8.2", title: "Endpoint Artifacts for Beginners", description: "Compare endpoint, identity, and browser records while noting evidence limits.", duration: "30 min", status: "unlocked" },
           { id: "cyber-8.3", title: "Building a Defensible Incident Timeline", description: "Normalize timestamps and build a timeline grounded in source records.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-8.4", title: "Volatile and Persistent Evidence", description: "Understand why some evidence can disappear and why collection must follow authorized procedures.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-8.5", title: "Forensic Findings and Evidence Limitations", description: "Write careful findings that distinguish observations, interpretations, and unanswered questions.", duration: "20 min", status: "unlocked" },
         ],
       },
       {
@@ -2334,6 +2350,8 @@ export const courses: Course[] = [
           { id: "cyber-9.1", title: "SIEM Basics and Alert Triage", description: "Review underlying events, correlate context, and document alert decisions.", duration: "25 min", status: "unlocked" },
           { id: "cyber-9.2", title: "Threat Intelligence and IOC Enrichment", description: "Assess indicator age, confidence, privacy, and local evidence before action.", duration: "30 min", status: "unlocked" },
           { id: "cyber-9.3", title: "Correlating a Blue-Team Investigation", description: "Connect email, identity, endpoint, and network signals in a defensible handoff.", duration: "35 min", status: "unlocked" },
+          { id: "cyber-9.4", title: "SIEM Search Strategy and Field Interpretation", description: "Build focused searches, choose useful time ranges, and validate what event fields actually mean.", duration: "20 min", status: "unlocked" },
+          { id: "cyber-9.5", title: "Detection Tuning and False Positives", description: "Improve alert quality by documenting benign patterns without hiding meaningful activity.", duration: "20 min", status: "unlocked" },
         ],
       },
     ],

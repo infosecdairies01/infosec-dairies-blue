@@ -896,6 +896,438 @@ Do not claim that the proxy connection proves data exfiltration. State what the 
       ],
     },
   },
+  {
+    id: "cyber-1.4",
+    courseId,
+    title: "Security Policies and Shared Responsibility",
+    content: `# Security Policies and Shared Responsibility
+
+Security expectations work best when people can find and follow them. A **policy** explains an organization's intent and responsibilities. A **standard** sets specific required safeguards, while a **procedure** describes the steps for completing a task. For example, a policy may require protected access to customer data, a standard may require MFA, and a procedure may explain how an employee requests access.
+
+## Put guidance into practice
+
+Policies should have an owner, an approval date, and a review schedule. If a business need requires an exception, document its scope, owner, safeguards, approval, and expiry or review date. An undocumented exception can quietly become permanent.
+
+Security is shared across employees, managers, technology teams, and service providers. Each person should know where their responsibility starts and when to ask for help.
+
+### Quick check
+
+A team cannot use the approved MFA method on one older system. The safe response is to report the gap, follow the formal exception process, and use approved compensating safeguards—not to silently disable the requirement.
+`,
+    keyTakeaways: [
+      "Policies set expectations, standards define requirements, and procedures explain steps.",
+      "Exceptions should be approved, owned, documented, and reviewed.",
+      "Security responsibilities are shared, but each task still needs a clear owner.",
+    ],
+  },
+  {
+    id: "cyber-1.5",
+    courseId,
+    title: "Privacy, Ethics, and Responsible Security",
+    content: `# Privacy, Ethics, and Responsible Security
+
+Security work often involves sensitive information. Ethical handling means collecting only what is needed for an approved purpose, limiting access, and using authorized systems. A security role or tool does not automatically grant permission to inspect every account, device, or file.
+
+## Work within authorization
+
+Before testing a system or reviewing information, confirm the written scope, approved time, permitted methods, and contact for questions. Stop and report unexpected sensitive data or a system impact outside that scope. Do not copy, publish, or explore information simply because it is accessible.
+
+When a weakness is found, use the organization's vulnerability-reporting process or the affected provider's published disclosure channel. Share enough detail to help the owner reproduce and address the issue, but do not disclose it publicly before coordinated handling.
+
+### Quick check
+
+If a test unexpectedly reaches a customer record, stop that activity, preserve only the minimum approved evidence, and notify the responsible contact.
+`,
+    keyTakeaways: [
+      "Access and testing must stay within explicit authorization and scope.",
+      "Minimize collection and protect sensitive information encountered during security work.",
+      "Report vulnerabilities through approved channels and coordinate disclosure responsibly.",
+    ],
+  },
+  {
+    id: "cyber-2.4",
+    courseId,
+    title: "Credential Theft and Account Takeover",
+    content: `# Credential Theft and Account Takeover
+
+An account takeover happens when someone gains control of another person's account. Common warning signs include sign-ins from an unfamiliar device or location, unexpected MFA prompts, new recovery details, unfamiliar inbox rules, or activity at unusual times. A single signal can have a harmless explanation, so analysts validate it with the account owner and trusted records.
+
+## How credentials are put at risk
+
+Password reuse can let a password exposed at one service put other accounts at risk. Fake sign-in pages may capture credentials, while stolen browser sessions can sometimes be abused without a new password prompt. Repeated MFA requests may be an attempt to pressure a user into approving access.
+
+Use unique passwords, phishing-resistant MFA where available, and official recovery steps. If an account may be compromised, report it promptly and let the identity response team choose actions such as session revocation or credential reset.
+
+### Quick check
+
+An employee receives an MFA prompt they did not request. They should deny it, report the time and device details, and avoid sharing any code.
+`,
+    keyTakeaways: [
+      "Unexpected sign-ins, recovery changes, and MFA prompts are signals to validate.",
+      "Password reuse and stolen sessions can put accounts at risk in different ways.",
+      "Report suspected compromise; follow the identity team's approved response steps.",
+    ],
+  },
+  {
+    id: "cyber-2.5",
+    courseId,
+    title: "Ransomware and Digital Extortion",
+    content: `# Ransomware and Digital Extortion
+
+Ransomware incidents can disrupt access to files or services. Some campaigns also threaten to publish information they claim to have copied. A ransom note or a renamed file is an important clue, but responders still need to establish which systems and data are affected and whether the activity is ongoing.
+
+## Respond safely
+
+Do not delete files, run unapproved cleanup tools, or contact the sender. Report the visible message, affected device, time, and any recent changes through the designated incident channel. Follow authorized responder instructions for isolation and evidence preservation. Do not restore from backups until the response team has assessed the cause and recovery plan.
+
+Preparation reduces disruption: keep protected backups, test restoration, maintain current asset and contact lists, and practice who makes decisions during an outage. A backup should not be assumed safe until its integrity and restore process are checked.
+
+### Quick check
+
+If a shared folder suddenly becomes unreadable, record what is visible and report it; avoid reconnecting or restoring files on your own.
+`,
+    keyTakeaways: [
+      "Ransomware can affect availability and may involve threatened data exposure.",
+      "Preserve observations and follow the authorized incident process instead of improvising cleanup.",
+      "Protected, tested backups and practiced roles improve recovery readiness.",
+    ],
+  },
+  {
+    id: "cyber-3.4",
+    courseId,
+    title: "Privileged and Service Accounts",
+    content: `# Privileged and Service Accounts
+
+Some accounts can make high-impact changes. **Privileged accounts** may administer devices, approve access, or change security settings. **Service accounts** are used by applications or automated tasks rather than a person. Both need stronger ownership and oversight than ordinary accounts.
+
+## Reduce unnecessary privilege
+
+Use a separate administrator account for approved administrative work where practical, and keep daily browsing and email on a standard account. Grant elevated access only for a defined task and period when the system supports it. Review privileged group membership and record who approved changes.
+
+Every service account should have a named owner, a documented purpose, only the permissions it needs, and a managed credential. Avoid shared personal accounts or credentials stored in notes and scripts. Remove or disable accounts when the service is retired, following change procedures.
+
+### Quick check
+
+If a report finds an old service account with broad access and no owner, identify the service owner and review its required permissions before changing it.
+`,
+    keyTakeaways: [
+      "Separate everyday work from approved administrative actions where possible.",
+      "Privileged access should be limited, approved, and reviewed.",
+      "Service accounts need an owner, a clear purpose, and narrowly scoped permissions.",
+    ],
+  },
+  {
+    id: "cyber-3.5",
+    courseId,
+    title: "Account Lifecycle Management",
+    content: `# Account Lifecycle Management
+
+Accounts should follow a consistent lifecycle: request, approval, creation, review, change, and removal. This is sometimes described as **joiner, mover, leaver**: a person joins, changes role, or leaves. Each event can change what access is appropriate.
+
+## Make each transition visible
+
+At onboarding, confirm the person's identity, manager, role, and approved access. When responsibilities change, review old permissions rather than only adding new ones. When employment or a contract ends, use the established process to remove access across relevant applications, devices, remote access, and shared workspaces.
+
+Automated records can help confirm that a request was approved and completed. Periodic access reviews are still important because roles and projects change. Temporary access should have an end date and an accountable owner.
+
+### Quick check
+
+A contractor finishes a project early. The sponsor should notify the access owner so the temporary account and shared links can be reviewed and removed promptly.
+`,
+    keyTakeaways: [
+      "Identity access follows people through onboarding, role changes, and departure.",
+      "Review old access when responsibilities change; do not only add permissions.",
+      "Temporary access needs an owner and an expiry or review date.",
+    ],
+  },
+  {
+    id: "cyber-4.4",
+    courseId,
+    title: "Firewalls, Ports, and Secure Connections",
+    content: `# Firewalls, Ports, and Secure Connections
+
+A firewall applies rules to network traffic. Rules may consider the source, destination, protocol, and service port. A port is a numbered endpoint used by an application; it does not identify a person or prove that a service is safe. Organizations should allow only the communication needed for a business purpose and review rules when systems change.
+
+## Interpret connections carefully
+
+Encryption such as HTTPS helps protect data while it travels between a browser and a service. It does not prove that the destination is the correct organization or that the page itself is trustworthy. Use bookmarks or approved links for important services and report unexpected certificate warnings instead of bypassing them.
+
+When investigating a connection, note the device, account, destination, time, and approved business context. A blocked or allowed connection is one record—not a complete explanation of user intent or impact.
+
+### Quick check
+
+A browser shows a secure connection to a link from an unexpected message. Verify the service through a known route before entering credentials.
+`,
+    keyTakeaways: [
+      "Firewall rules control permitted network paths and should match business need.",
+      "Ports describe application endpoints, not whether a connection is trustworthy.",
+      "Encryption protects traffic in transit but does not validate the sender's intent.",
+    ],
+  },
+  {
+    id: "cyber-4.5",
+    courseId,
+    title: "Wi-Fi and Remote Work Safety",
+    content: `# Wi-Fi and Remote Work Safety
+
+Wireless networks let devices connect without a cable, but nearby people may be able to observe or attempt to join poorly protected networks. Use organization-managed Wi-Fi and devices where available, and follow the approved remote-access method for work systems.
+
+## Choose a safer connection
+
+Use a unique network password and modern security settings supported by the router. Keep guest devices on a separate guest network when possible. Avoid unknown open networks for sensitive work; a familiar network name alone does not prove that a hotspot belongs to the expected venue. If remote access requires a company VPN or other protected service, use the one provided by the organization.
+
+Turn off automatic connection to networks you do not trust, keep devices updated, and lock the screen when away. Report a lost device or unexpected network warning promptly.
+
+### Quick check
+
+At a café, an employee sees two similar Wi-Fi names. They should confirm the correct network with venue staff and use the company's approved secure access method.
+`,
+    keyTakeaways: [
+      "Prefer managed, protected networks and approved remote-access services.",
+      "A familiar network name does not prove a hotspot is legitimate.",
+      "Keep devices updated, avoid automatic joins to unknown networks, and report losses.",
+    ],
+  },
+  {
+    id: "cyber-5.4",
+    courseId,
+    title: "Privacy, Data Minimization, and Retention",
+    content: `# Privacy, Data Minimization, and Retention
+
+Data minimization means collecting and keeping only the information needed for a stated, approved purpose. Less unnecessary data means fewer records to protect, fewer people who need access, and less impact if something is exposed.
+
+## Follow the information lifecycle
+
+Before collecting information, identify the purpose and the approved fields. Use classification and access rules while data is stored or shared. Retention schedules define how long records should be kept; legal, contractual, and business requirements may affect the schedule. Do not delete records early or keep them indefinitely without approval.
+
+When the retention period ends, use the organization's approved disposal process. If there is a security incident, investigation, or legal hold, preserve relevant records as directed rather than making independent changes.
+
+### Quick check
+
+A project export contains extra customer fields that are not needed for analysis. Use an approved process to remove unnecessary fields before sharing and record the purpose of the remaining data.
+`,
+    keyTakeaways: [
+      "Collect only what is needed for an approved purpose.",
+      "Follow retention schedules and preserve records when a hold or response process requires it.",
+      "Use approved disposal methods when information is no longer required.",
+    ],
+  },
+  {
+    id: "cyber-5.5",
+    courseId,
+    title: "Secure File Sharing and Data Loss Prevention",
+    content: `# Secure File Sharing and Data Loss Prevention
+
+Sharing a file safely means choosing an approved service, confirming the recipients, and granting only the access they need. A link set to “anyone with the link” can travel beyond the original team, even when the file itself stays in a managed service.
+
+## Use controls deliberately
+
+Prefer named recipients or approved groups, set an expiry for temporary access, and review whether recipients can view, edit, or download. Check the classification before sharing and confirm the destination address carefully. Data loss prevention (DLP) controls may warn, block, or log transfers that appear to expose sensitive information. A warning should be reviewed through policy, not bypassed to finish a task faster.
+
+If a file is shared incorrectly, report what was shared, with whom, and when. Follow the response process to remove access and assess impact; do not assume deleting a link erases copies already downloaded.
+
+### Quick check
+
+Before sending a customer spreadsheet to a supplier, confirm the approved transfer method, recipient, minimum required fields, and access expiry.
+`,
+    keyTakeaways: [
+      "Confirm file classification, recipient identity, and permissions before sharing.",
+      "DLP alerts support policy enforcement but need the approved review process.",
+      "Report misdirected information promptly and document the exposure details.",
+    ],
+  },
+  {
+    id: "cyber-6.4",
+    courseId,
+    title: "Vulnerability Reporting and Prioritization",
+    content: `# Vulnerability Reporting and Prioritization
+
+A vulnerability is a weakness that could affect a system or its information. Finding one does not automatically mean it is being exploited. Organizations track reported issues, determine which assets are affected, and plan remediation based on risk.
+
+## Report; do not test beyond your role
+
+Use the approved internal process or the service provider's published security contact. Include the affected product or asset, version if known, where the information came from, and the time observed. Avoid running extra tests, accessing data, or changing a system unless you have explicit authorization.
+
+Teams consider severity, internet exposure, available fixes, evidence of active exploitation, business importance, and existing safeguards. A high-severity issue on a critical exposed service may need faster action than a lower-risk issue on an isolated test system. Track an owner, target date, and any approved exception.
+
+### Quick check
+
+If an employee notices an outdated public-facing service, they should report the asset and observation to its owner instead of attempting an unauthorized test.
+`,
+    keyTakeaways: [
+      "Report vulnerabilities through authorized channels and stay within scope.",
+      "Prioritization considers severity, exposure, threat evidence, and business impact.",
+      "Remediation needs an owner, target date, and documented exception when delayed.",
+    ],
+  },
+  {
+    id: "cyber-6.5",
+    courseId,
+    title: "Incident Escalation and Communication",
+    content: `# Incident Escalation and Communication
+
+Good incident communication helps the next person make a safe decision. A short handoff should state what was observed, when it happened, which accounts or systems may be affected, what actions were taken, and what remains unknown. Label user reports separately from records verified in a system.
+
+## Choose the right audience
+
+Use the designated incident channel and follow severity and escalation rules. Include the incident owner, relevant service or business contact, and the next action with its owner. Share sensitive details only with people who need them. Do not post incident information publicly or speculate about a cause before evidence supports it.
+
+For urgent issues, use the approved escalation path rather than relying only on email or a ticket that may not be seen promptly. Keep timestamps and time zones consistent so teams can coordinate.
+
+### Quick check
+
+A user reports an unusual sign-in but the identity logs are not yet checked. The handoff should say “user-reported” and request validation, not state that the account is confirmed compromised.
+`,
+    keyTakeaways: [
+      "A useful handoff includes evidence, impact, actions, uncertainty, and next owners.",
+      "Use approved channels and share details only with the people who need them.",
+      "Separate user reports and hypotheses from facts verified in source systems.",
+    ],
+  },
+  {
+    id: "cyber-7.4",
+    courseId,
+    title: "SPF, DKIM, and DMARC in Practice",
+    content: `# SPF, DKIM, and DMARC in Practice
+
+Email authentication helps receiving systems evaluate whether a message is consistent with a domain's sending rules. **SPF** checks whether a sending system is authorized for a domain. **DKIM** uses a digital signature to help verify that selected message content was signed by a domain. **DMARC** lets a domain publish how receivers should handle messages that fail alignment checks and can provide reports.
+
+## Read results with context
+
+Pass and fail results are clues, not final verdicts. Forwarding, mailing lists, configuration errors, and legitimate third-party senders can affect results. A pass does not prove that a mailbox was not compromised or that a message is safe. Compare the results with the actual sender, Reply-To, message context, delivery path, and internal mail records.
+
+Preserve the original message and its headers using the approved reporting process. Let the mail administrator confirm domain configuration or unusual delivery behavior.
+
+### Quick check
+
+A message passes SPF but has an unexpected payment request and unfamiliar Reply-To. Continue validating the request rather than treating one passing check as proof.
+`,
+    keyTakeaways: [
+      "SPF, DKIM, and DMARC provide different email-authentication signals.",
+      "Authentication results need message and delivery context; they are not safety verdicts.",
+      "Preserve headers and escalate configuration questions to the mail team.",
+    ],
+  },
+  {
+    id: "cyber-7.5",
+    courseId,
+    title: "Business Email Compromise and Payment Fraud",
+    content: `# Business Email Compromise and Payment Fraud
+
+Business email compromise (BEC) uses trusted business relationships to request a payment, payroll change, gift card, or sensitive document. The message may come from a lookalike address or a legitimate account that has been misused. A familiar display name is not enough to verify a request.
+
+## Protect high-impact requests
+
+Follow the organization's dual-approval and vendor-change procedures. Verify new bank details or urgent payment changes using a previously recorded phone number or another trusted channel, not the contact details in the message. Keep the request on hold until the authorized approver confirms it.
+
+If money or information may already have been sent, report immediately through the designated fraud and security channels. Include times, amounts if known, recipients, and any conversations. Do not delete messages or confront the sender; preserve evidence for the response team.
+
+### Quick check
+
+A manager emails from a familiar account asking to bypass approval for an urgent transfer. Pause the transaction and verify through the established approval process.
+`,
+    keyTakeaways: [
+      "BEC can use lookalike identities or misused legitimate accounts.",
+      "Verify payment and account changes through a known, independent channel.",
+      "Report suspected loss immediately and preserve the original communication.",
+    ],
+  },
+  {
+    id: "cyber-8.4",
+    courseId,
+    title: "Volatile and Persistent Evidence",
+    content: `# Volatile and Persistent Evidence
+
+Digital evidence can change or disappear. **Volatile** information—such as active network connections, running processes, or data held in memory—may be lost when a device is shut down or changes state. **Persistent** information, such as files stored on a drive or centralized logs, may remain available longer, though it can still be altered or rotated.
+
+## Let authorized responders choose the method
+
+Collecting live information can affect a system and may expose sensitive data. The correct action depends on the incident, system, legal requirements, and the organization's procedures. A beginner analyst should record what is visible, report the device and time, and avoid powering off, restarting, or running collection tools unless instructed by an authorized responder.
+
+Record the source, time zone, collector, and method used for any approved collection. Preserve original evidence and document any system changes made during response.
+
+### Quick check
+
+If a laptop may be involved in an incident, do not shut it down to “preserve” it automatically; contact the response lead for the approved handling decision.
+`,
+    keyTakeaways: [
+      "Some evidence changes or disappears quickly, while other records persist longer.",
+      "Live collection can affect a system and must follow approved procedures.",
+      "Document the source, time, method, and any response action that changes system state.",
+    ],
+  },
+  {
+    id: "cyber-8.5",
+    courseId,
+    title: "Forensic Findings and Evidence Limitations",
+    content: `# Forensic Findings and Evidence Limitations
+
+A forensic note should let another analyst understand what was examined and how the conclusion was reached. Describe the source, collection method, relevant time range, tool or system record, and any handling limitations. Keep original values and time zones when normalizing timestamps.
+
+## Separate observation from interpretation
+
+An observation is what a record directly shows: for example, an endpoint log recorded a file download at a particular time. An interpretation explains what that may mean. A download record alone does not prove that the file executed, and one blocked alert does not prove that no other activity occurred.
+
+Use careful language such as “the record shows,” “this is consistent with,” or “not confirmed.” Identify missing logs, clock differences, incomplete scope, and other uncertainty. Link each conclusion to evidence and state what additional check could resolve an open question.
+
+### Quick check
+
+If a source records a successful sign-in but no endpoint activity, report the sign-in and state that device impact has not been established.
+`,
+    keyTakeaways: [
+      "Document what was examined, how it was handled, and the time range involved.",
+      "Separate direct observations from interpretations and conclusions.",
+      "State evidence gaps and avoid claiming more than the records support.",
+    ],
+  },
+  {
+    id: "cyber-9.4",
+    courseId,
+    title: "SIEM Search Strategy and Field Interpretation",
+    content: `# SIEM Search Strategy and Field Interpretation
+
+A useful SIEM search starts with a question. Decide which account, device, event, or time period matters, then choose the relevant data source and a reasonable time range. Begin with a narrow search and add filters as you learn what the records contain. Searching every source for all time can be slow and can hide the useful result in noise.
+
+## Read fields before drawing conclusions
+
+Field names and meanings can differ across products. Confirm whether a timestamp is event time or collection time, whether an address is a client or server, and whether a user value is a display name or stable account identifier. Check a sample of underlying events and compare important results with the source system.
+
+Record the query purpose, time window, key filters, and limits. A result count is not proof of completeness if logs are missing or fields are not normalized.
+
+### Quick check
+
+An alert search shows no events for a device. Confirm that the device identifier is correct, the source is collecting, and the time range covers the reported activity.
+`,
+    keyTakeaways: [
+      "Translate an investigation question into a source, time range, and focused filters.",
+      "Validate field meaning and timestamps before interpreting results.",
+      "A search with no results may reflect missing data or mismatched fields, not no activity.",
+    ],
+  },
+  {
+    id: "cyber-9.5",
+    courseId,
+    title: "Detection Tuning and False Positives",
+    content: `# Detection Tuning and False Positives
+
+A detection rule should identify behavior that matters and provide enough context for an analyst to investigate. A **false positive** is an alert that does not represent the harmful activity the rule is meant to find. Too many low-value alerts can cause fatigue, but suppressing broadly can hide real events.
+
+## Tune with evidence
+
+Review examples over a representative period. Identify which legitimate workflow caused the alert, whether the rule has the fields and thresholds it needs, and whether a safe condition can reduce noise without excluding risky cases. Any allowlist should be narrow, documented, owned, and reviewed; avoid exclusions based only on a user name or one temporary observation.
+
+Test changes against known benign and suspicious examples, record the expected impact, and monitor after deployment. Keep a rollback path and send rule changes through the assigned owner and approval process.
+
+### Quick check
+
+If one scheduled admin task creates repeated alerts, validate its owner and expected behavior before creating a limited exception; continue monitoring for unusual changes to that task.
+`,
+    keyTakeaways: [
+      "Measure alert quality and investigate the cause of recurring benign events.",
+      "Keep exclusions narrow, documented, owned, and time-bound where possible.",
+      "Test rule changes and monitor their impact instead of silently suppressing alerts.",
+    ],
+  },
 ];
 
 const makeQuestion = (
