@@ -2373,6 +2373,99 @@ export const courses: Course[] = [
       { id: "cyber-r3", title: "OWASP Top 10", description: "A reference for common web application security risks.", type: "link", url: "https://owasp.org/www-project-top-ten/" },
     ],
   },
+  {
+    id: "linux-fundamentals",
+    title: "Linux Fundamentals for Cybersecurity",
+    shortTitle: "Linux Fundamentals",
+    description: "Build practical Linux skills for cybersecurity: navigate files, understand users and permissions, inspect processes and networks, review logs, and support evidence-first defensive triage.",
+    difficulty: "easy",
+    duration: "15 hours",
+    price: 499,
+    bgImage: "courses/network-fundamentals-bg.jpg",
+    modules: [
+      {
+        id: "linux-1", title: "Linux and the Command Line", quizId: "linux-q1",
+        lessons: [
+          { id: "linux-1.1", title: "Linux in Cybersecurity", description: "Understand Linux distributions, kernels, shells, services, and common security uses.", duration: "25 min", status: "unlocked" },
+          { id: "linux-1.2", title: "Terminal Orientation and Safe Habits", description: "Read commands carefully, identify risky options, and practice safely in an authorized environment.", duration: "25 min", status: "unlocked" },
+          { id: "linux-1.3", title: "Getting Help and Identifying the Host", description: "Identify the distribution and kernel, find command documentation, and record safe host context.", duration: "30 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-2", title: "Filesystem Navigation and Metadata", quizId: "linux-q2",
+        lessons: [
+          { id: "linux-2.1", title: "Filesystem Layout and Absolute Paths", description: "Read Linux paths and recognize common system, user, log, and virtual directories.", duration: "25 min", status: "unlocked" },
+          { id: "linux-2.2", title: "Finding Files and Reading Metadata", description: "Search within scope and interpret file type, ownership, size, and timestamps.", duration: "30 min", status: "unlocked" },
+          { id: "linux-2.3", title: "Directories, Links, and Mounts", description: "Understand symbolic links and mount points while checking filesystem context.", duration: "30 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-3", title: "Text Processing and Log Basics", quizId: "linux-q3",
+        lessons: [
+          { id: "linux-3.1", title: "Viewing Files and Working with Text", description: "Inspect bounded file sections and choose tools suited to the data format.", duration: "25 min", status: "unlocked" },
+          { id: "linux-3.2", title: "Search, Filter, and Summarize", description: "Use grep and shell pipelines while protecting source evidence and validating output.", duration: "30 min", status: "unlocked" },
+          { id: "linux-3.3", title: "Build a Safe Log Summary", description: "Create a reproducible first-pass summary from an approved authentication log.", duration: "35 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-4", title: "Users, Groups, and Permissions", quizId: "linux-q4",
+        lessons: [
+          { id: "linux-4.1", title: "Users, Groups, and Account Context", description: "Identify account and group context across local and directory-backed identities.", duration: "25 min", status: "unlocked" },
+          { id: "linux-4.2", title: "Permissions, Ownership, and Least Privilege", description: "Interpret owner, group, and other permissions and apply safe least-privilege concepts.", duration: "30 min", status: "unlocked" },
+          { id: "linux-4.3", title: "sudo, Authentication, and Account Review", description: "Review privilege policy and authentication evidence without changing system accounts.", duration: "35 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-5", title: "Processes, Services, and Packages", quizId: "linux-q5",
+        lessons: [
+          { id: "linux-5.1", title: "Processes and Resource Use", description: "Inspect process identity, lineage, owner, arguments, and resource context.", duration: "30 min", status: "unlocked" },
+          { id: "linux-5.2", title: "Services and systemd", description: "Check service state and journal entries while distinguishing inspection from changes.", duration: "30 min", status: "unlocked" },
+          { id: "linux-5.3", title: "Packages, Updates, and Software Inventory", description: "Recognize package-management differences and follow safe update practices.", duration: "30 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-6", title: "Linux Network Fundamentals", quizId: "linux-q6",
+        lessons: [
+          { id: "linux-6.1", title: "Interfaces, Addresses, and Routes", description: "Read local interface state, addresses, and routing decisions.", duration: "25 min", status: "unlocked" },
+          { id: "linux-6.2", title: "Ports, Sockets, DNS, and Connections", description: "Interpret listening sockets and resolver results with host and network context.", duration: "30 min", status: "unlocked" },
+          { id: "linux-6.3", title: "Network Troubleshooting for Analysts", description: "Troubleshoot from interface through DNS using only authorized test destinations.", duration: "35 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-7", title: "Logs, Authentication, and Evidence", quizId: "linux-q7",
+        lessons: [
+          { id: "linux-7.1", title: "Linux Logs and the Journal", description: "Collect bounded, reproducible records from journald and configured log sources.", duration: "30 min", status: "unlocked" },
+          { id: "linux-7.2", title: "Authentication Events and SSH Review", description: "Correlate login results by account, source, time, and expected activity.", duration: "30 min", status: "unlocked" },
+          { id: "linux-7.3", title: "Time, Integrity, and Incident Evidence", description: "Document clock context, preserve copies, and use hashes appropriately in a timeline.", duration: "35 min", status: "unlocked" },
+        ],
+      },
+      {
+        id: "linux-8", title: "Hardening and Defensive Triage", quizId: "linux-q8",
+        lessons: [
+          { id: "linux-8.1", title: "Linux Host Hardening Basics", description: "Apply baseline-driven hardening while considering host role and service impact.", duration: "30 min", status: "unlocked" },
+          { id: "linux-8.2", title: "Secure Administration and Change Safety", description: "Protect credentials and plan approved, reversible system changes.", duration: "30 min", status: "unlocked" },
+          { id: "linux-8.3", title: "Capstone: Triage a Linux Host", description: "Build an evidence-first handoff from Linux logs, services, processes, and network context.", duration: "40 min", status: "unlocked" },
+        ],
+      },
+    ],
+    quizzes: [
+      { id: "linux-q1", title: "Linux Orientation and Safe Shell Use", description: "Identify system context and choose safe first commands during a defensive review.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q2", title: "Filesystem and Path Investigation", description: "Interpret Linux paths, metadata, links, and mounts in a bounded investigation.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q3", title: "Text Processing and Log Summaries", description: "Choose safe, reproducible ways to filter and summarize security records.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q4", title: "Accounts and Permissions", description: "Apply identity and least-privilege concepts to routine defensive checks.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q5", title: "Processes, Services, and Packages", description: "Investigate running software and services without disrupting the host.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q6", title: "Linux Network Fundamentals", description: "Read interface, route, socket, and resolver information within authorized scope.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q7", title: "Logs and Evidence Handling", description: "Review Linux authentication records and preserve a defensible incident timeline.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q8", title: "Hardening and Defensive Triage", description: "Choose evidence-first, authorized responses to Linux security findings.", questionCount: 4, passingScore: 70, duration: "12 min", status: "unlocked" },
+      { id: "linux-q9", title: "Linux Fundamentals for Cybersecurity — Certification Exam", description: "Scenario-based exam across all eight course modules. Pass with 80% to earn your certificate.", questionCount: 30, passingScore: 80, duration: "60 min", status: "unlocked" },
+    ],
+    resources: [
+      { id: "linux-r1", title: "Linux man-pages Project", description: "Reference pages for Linux commands, system calls, and administration tools.", type: "link", url: "https://www.kernel.org/doc/man-pages/" },
+      { id: "linux-r2", title: "Ubuntu Server Documentation", description: "Official documentation for Ubuntu server administration and security.", type: "link", url: "https://documentation.ubuntu.com/server/" },
+      { id: "linux-r3", title: "Debian Administrator's Handbook", description: "A practical reference for Debian system administration concepts.", type: "link", url: "https://www.debian.org/doc/manuals/debian-handbook/" },
+      { id: "linux-r4", title: "Red Hat Enterprise Linux Documentation", description: "Official Red Hat Enterprise Linux administration and security guides.", type: "link", url: "https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/" },
+    ],
+  },
 ];
 
 export const getCourseById = (id: string): Course | undefined => {

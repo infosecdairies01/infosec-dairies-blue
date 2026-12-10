@@ -30,6 +30,7 @@ import { finalExams } from "@/data/quizzes/finalExams";
 import { socFinalExam } from "@/data/quizzes/socFinalExam";
 import { logAnalysisFinalExam } from "@/data/quizzes/logAnalysisFinalExam";
 import { cybersecurityFundamentalsQuizzes } from "@/data/cybersecurityFundamentals";
+import { linuxFundamentalsQuizzes } from "@/data/linuxFundamentals";
 
 const baseQuizzes: QuizData[] = [
   {
@@ -9175,7 +9176,7 @@ const baseQuizzes: QuizData[] = [
 ];
 
 export const quizzes: QuizData[] = [...baseQuizzes, ...sapPart1, ...sapPart2, ...sapPart3, ...sapPart4,
-  ...finalExams, ...socFinalExam, ...logAnalysisFinalExam, ...cybersecurityFundamentalsQuizzes];
+  ...finalExams, ...socFinalExam, ...logAnalysisFinalExam, ...cybersecurityFundamentalsQuizzes, ...linuxFundamentalsQuizzes];
 
 export const getQuizById = (courseId: string, quizId: string): QuizData | undefined => {
   return quizzes.find(q => q.courseId === courseId && q.quizId === quizId);

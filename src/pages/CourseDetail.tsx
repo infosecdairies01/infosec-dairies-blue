@@ -16,6 +16,7 @@ import threatHuntingBg from "@/assets/courses/threat-hunting-bg.jpg";
 import detectionEngineeringBg from "@/assets/courses/detection-engineering-bg.jpg";
 import malwareAnalysisBg from "@/assets/courses/malware-analysis-bg.jpg";
 import cybersecurityFrameworksBg from "@/assets/courses/cybersecurity-frameworks-bg.jpg";
+import networkFundamentalsBg from "@/assets/courses/network-fundamentals-bg.jpg";
 const courseBackgrounds: Record<string, string> = {
   "soc-fundamentals": socFundamentalsBg,
   "log-analysis": logAnalysisBg,
@@ -25,7 +26,8 @@ const courseBackgrounds: Record<string, string> = {
   "threat-hunting": threatHuntingBg,
   "detection-engineering": detectionEngineeringBg,
   "malware-analysis": malwareAnalysisBg,
-  "cybersecurity-fundamentals": cybersecurityFrameworksBg
+  "cybersecurity-fundamentals": cybersecurityFrameworksBg,
+  "linux-fundamentals": networkFundamentalsBg
 };
 const difficultyLabels = {
   easy: "Beginner",
