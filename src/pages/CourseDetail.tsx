@@ -63,6 +63,17 @@ const CourseDetail = () => {
   const totalLessons = course.modules.reduce((acc, m) => acc + m.lessons.length, 0);
   const completedLessons = course.modules.reduce((acc, m) => acc + m.lessons.filter(l => l.status === "completed").length, 0);
   const progressPercent = Math.round(completedLessons / totalLessons * 100);
+  const courseOutcomes = course.id === "linux-fundamentals"
+    ? [
+        "Navigate Linux files and interpret command output safely.",
+        "Inspect users, permissions, processes, services, and network context.",
+        "Review Linux logs and prepare evidence-first defensive triage notes.",
+      ]
+    : [
+        "Understand the basics of SOC operations and cybersecurity concepts.",
+        "Analyze logs to identify suspicious activity and potential threats.",
+        "Learn to use SIEM tools to monitor and respond to security incidents.",
+      ];
   return <main className="min-h-screen bg-background">
       <Navbar />
 
@@ -116,18 +127,12 @@ const CourseDetail = () => {
 
                 {/* Outcomes */}
                 <ul className="space-y-3">
-                  <li className="flex items-start gap-3 text-muted-foreground">
-                    <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    Understand the basics of SOC operations and cybersecurity concepts.
-                  </li>
-                  <li className="flex items-start gap-3 text-muted-foreground">
-                    <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    Analyze logs to identify suspicious activity and potential threats.
-                  </li>
-                  <li className="flex items-start gap-3 text-muted-foreground">
-                    <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                    Learn to use SIEM tools to monitor and respond to security incidents.
-                  </li>
+                  {courseOutcomes.map((outcome) => (
+                    <li key={outcome} className="flex items-start gap-3 text-muted-foreground">
+                      <span className="w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
+                      {outcome}
+                    </li>
+                  ))}
                 </ul>
               </div>
 

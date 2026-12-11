@@ -23,7 +23,7 @@ Linux is an operating-system family used on servers, cloud workloads, security a
 - A **shell** accepts commands and starts programs. Bash is common, but it is not the operating system itself.
 - A **service** is a background program managed by the host, often through systemd.
 
-Commands and paths may vary by distribution. Debian-based systems commonly use APT and may log authentication events to `/var/log/auth.log`; Red Hat-based systems commonly use DNF and journald. Always identify the host before following a platform-specific procedure.
+Commands and paths may vary by distribution. Debian-based systems commonly use APT and may log authentication events to \`/var/log/auth.log\`; Red Hat-based systems commonly use DNF and journald. Always identify the host before following a platform-specific procedure.
 
 ## A defensive analyst's perspective
 
